@@ -1,0 +1,174 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #87ceeb; 
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #333;
+}
+
+header {
+    background-color: #7fc6f0; 
+    text-align: center;        
+    padding: 20px 0;           
+}
+
+header h1 {
+    color: #00008b;          
+    margin: 0 0 10px 0;        
+    font-size: 2em;
+}
+
+header nav a {
+    color: #007acc;            
+    text-decoration: none;     
+    margin: 0 15px;            
+    font-size: 1em;
+}
+
+header nav a:hover {
+    text-decoration: underline; 
+}
+
+.center-image {
+  display: block;
+  margin: 20px auto;
+  width: 300px; 
+}
+
+
+h1 {
+    color: #0c0079; 
+    margin-top: 30px;
+    font-size: 32px;
+}
+
+h2 {
+    color: #0288d1; 
+}
+
+h3 {
+    color: #00796b; 
+    margin-top: 20px;
+}
+
+a {
+    color: #0288d1; 
+    text-decoration: none;
+}
+
+a:hover {
+    color: #005f73; 
+}
+
+
+button {
+    background-color: #00796b; 
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-top: 5px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #004d40; 
+}
+
+
+.container, .event-box, .about-container, .contact-box, .home-box {
+    background-color: #ffffff; 
+    width: 450px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px #0000001a; 
+    text-align: left;
+}
+
+input[type="text"], input[type="email"], textarea {
+    width: 90%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.follow-me {
+    text-align: center;
+    background-color: #a8d0e6; 
+    padding: 20px 0;
+}
+
+.follow-me h2 {
+    color: #008080; 
+    margin-bottom: 10px;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin: 0 10px; 
+}
+
+.social-icons img {
+    transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.2); 
+}
+
+
+textarea {
+    resize: vertical;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+    color: #000000;
+}
+
+hr {
+    border: 1px solid #b2dfdb; 
+    margin: 20px 0;
+}
+
+#counter, #result, #skillMessage {
+    font-weight: bold;
+    color: #d32f2f; 
+    margin-top: 5px;
+}
+
+ul {
+    margin-left: 20px;
+    color: #555;
+}
+
+ul li {
+    margin-bottom: 6px;
+}
+
+
+footer {
+    background-color: #00ffe1; 
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+button, input, textarea {
+    transition: all 0.3s ease;
+}
+
+@media screen and (max-width: 600px) {
+    .container, .event-box, .about-container, .contact-box, .home-box {
+        width: 90%;
+    }
+}
